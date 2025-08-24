@@ -3,7 +3,7 @@ import 'package:mobilelab1cet203/screen/item.dart';
 import 'package:mobilelab1cet203/screen/addform.dart';
 
 void main() {
-  runApp(const MyApp());                     // ✅ เดิมเป็น AddForm()
+  runApp(const MyApp());      
 }
 
 class MyApp extends StatelessWidget {
@@ -15,8 +15,8 @@ class MyApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       initialRoute: '/',
       routes: {
-        '/': (context) => const Item(),      // ✅ หน้าแรก
-        '/addform': (context) => const AddForm(),  // ✅ เส้นทางไปหน้าเพิ่มข้อมูล
+        '/': (context) => const Item(),    
+        '/addform': (context) => const AddForm(),  
       },
     );
   }
