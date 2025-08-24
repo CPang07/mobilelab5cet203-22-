@@ -1,3 +1,9 @@
+commit d12f47fb59568e07c90c3e4a505e270f176ff98b
+Author: Charuwan <charuwan.boonnak@gmail.com>
+Date:   Sun Aug 24 09:37:21 2025 +0700
+
+    เพิ่มไฟล์ git log
+
 commit f18589abbc83f3392981acfc93578b264e483570
 Author: Charuwan <charuwan.boonnak@gmail.com>
 Date:   Sun Aug 24 09:37:20 2025 +0700
